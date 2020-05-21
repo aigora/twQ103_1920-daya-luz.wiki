@@ -21,11 +21,13 @@ En caso de que el jugador introduzca un nombre y/o contraseña incorrecta el pro
 Cuando ya se haya elegido entre la opción A o la opción B, se mostrará en pantalla un nuevo menú. En él se podrá elegir temas, resultados o salir del programa.
 ![](https://github.com/aigora/twQ103_1920-daya-luz/blob/master/Menu%202.png)
 ### Temas
-Al elegir Temas, se desplegará un menú de opciones con los temas cuatro temas que se podrán jugar: ciencia, literatura, geografía e historia. 
+Al elegir Temas, se desplegará un menú de opciones en el que se mostrarán los cuatro temas que hay: ciencia, literatura, geografía e historia. 
 ![](https://github.com/aigora/twQ103_1920-daya-luz/blob/master/Menu%203.png)
 Para este ejemplo, elegiremos la opcion 1, ciencia, que mostrará en pantalla la pregunta con cuatro opciones a elegir entre una de ellas.
-
+![](https://github.com/aigora/twQ103_1920-daya-luz/blob/master/Pregunta.png)
+Una vez el jugador haya acabado con un tema puede elegir entre ver sus resultados o elegir un tema diferente al anterior.
 Para comprobar cuántos puntos hemos obtenido, debemos pinchar la opción 5, que nos llevará al menú anterior, y en el elegiremos la opción Resultados.
+![](https://github.com/aigora/twQ103_1920-daya-luz/blob/master/Resultados.png)
 
 
 
