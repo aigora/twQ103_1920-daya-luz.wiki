@@ -14,7 +14,7 @@ El nombre y la contraseña elegidas por el jugador se guardarán en un fichero c
 En caso de que el jugador ya esté registrado, el programa mostrará un mensaje de error pidiendo un nombre y una contraseña diferentes a las que ya había introducido.
 ![](https://github.com/aigora/twQ103_1920-daya-luz/blob/master/Error%20Registrar.png)
 ### Opción B:
-Para iniciar la partida, el jugador debe introducir un nombre y una contraseña ya registradas en el fichero.
+Para iniciar la partida, el jugador debe introducir un nombre y una contraseña ya registrados anteriormente. Estos datos deberán almacenarse en el fichero correspondiente.
 ![](https://github.com/aigora/twQ103_1920-daya-luz/blob/master/Iniciar%20partida.png)
 En caso de que el jugador introduzca un nombre y/o contraseña incorrecta el programa mostrará un mensaje de error informando al jugador de lo ocurrido.
 ![](https://github.com/aigora/twQ103_1920-daya-luz/blob/master/Error%20Usuario.png)
