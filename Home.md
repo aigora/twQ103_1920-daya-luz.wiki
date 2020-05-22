@@ -29,6 +29,6 @@ Para este ejemplo, elegiremos la opcion 1, ciencia, que mostrará en pantalla la
 Una vez el jugador haya acabado con un tema puede elegir entre ver sus resultados o realizar un tema diferente al anterior.
 Para comprobar cuántos puntos hemos obtenido, debemos pinchar la opción 5, que nos llevará al menú anterior, y en él elegiremos la opción Resultados.
 ![](https://github.com/aigora/twQ103_1920-daya-luz/blob/master/Resultados.png)
-
-
+## Diagrama de flujo
+![](https://github.com/aigora/twQ103_1920-daya-luz/blob/master/Diagrama.png)
 
